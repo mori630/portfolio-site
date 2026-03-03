@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; background-color: #f4f4f4; }
+        section { background: white; padding: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        h1 { color: #333; }
+        .skill-tag { background: #007bff; color: white; padding: 5px 10px; border-radius: 15px; font-size: 0.8em; margin-right: 5px; }
+    </style>
+</head>
+<body>
+<!-- おおまかな骨組みを作成-->
+<header>
+    <h1>My Portfolio</h1>
+    <p th:text="${message}"></p> </header>
+
+<section id="about">
+    <h2>自己紹介 / 経験</h2>
+    <p>WEBエンジニアを目指してJavaを中心に学習中。現在はSpring Bootを使ってポートフォリオサイトを構築しています。</p>
+</section>
+
+<section id="skills">
+    <h2>技術スキル</h2>
+    <span class="skill-tag">Java</span>
+    <span class="skill-tag">Spring Boot</span>
+    <span class="skill-tag">Git/GitHub</span>
+    <span class="skill-tag">JavaScript</span>
+</section>
+
+<section id="works">
+    <h2>成果物</h2>
+    <ul>
+        <li>
+            <strong>AI Page Summarizer</strong> (Chrome拡張機能)
+            <p>Gemini APIを使ってウェブページを要約するツール。JavaScriptで開発。</p>
+        </li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>連絡先</h2>
+    <p>メール: example@example.com</p>
+</section>
+
+</body>
+</html>
